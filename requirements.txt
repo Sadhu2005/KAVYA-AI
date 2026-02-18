@@ -1,0 +1,33 @@
+# KAVYA-AI Dependencies
+# Kannada Academic PDF Structuring Engine
+
+# PDF Processing
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+
+# OCR Support
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# LLM Integration
+anthropic>=0.18.0
+
+# Data Processing
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Text Processing
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.21.0
+
+# Language Detection (optional)
+langdetect>=1.0.9
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+
+# Development (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
